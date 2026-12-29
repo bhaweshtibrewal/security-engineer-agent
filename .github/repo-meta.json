@@ -1,0 +1,27 @@
+{
+  "description": "Security Engineer Agent: an AI agent skill for Claude, ChatGPT, Gemini, Codex, Cursor and GitHub Copilot. It reads a diff line by line for who can reach what, writes probe tests that fail before a fix and pass after, checks database grants and row security on a throwaway Postgres, works dependency alerts with scoped. Free under Apache-2.0.",
+  "homepage": "https://github.com/bhaweshtibrewal/xtarvrse-skills",
+  "topics": [
+    "security",
+    "appsec",
+    "security-testing",
+    "secret-scanning",
+    "vulnerability",
+    "regression-testing",
+    "devsecops",
+    "code-review",
+    "access-control",
+    "agent-skills",
+    "claude-skills",
+    "claude-code-skill",
+    "agents-md",
+    "codex-skills",
+    "chatgpt-skills",
+    "gemini-skills",
+    "cursor-skills",
+    "copilot-skills",
+    "ai-agent-skills",
+    "xtarvrse"
+  ],
+  "social_preview": "assets/social-preview.png"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "security-engineer-agent",
+  "description": "Acts as a hands-on security engineer. Reads a diff line by line for who can reach what, writes probe tests that fail before a fix and pass after, checks database grants and row security on a throwaway Postgres, works dependency alerts with scoped upgrades, runs read-only exposure and header checks and scans for secret-shaped strings with masked output. Use it to execute a security review plan or to prove a security finding with evidence.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Bhawesh Tibrewal"
+  },
+  "homepage": "https://github.com/bhaweshtibrewal/security-engineer-agent",
+  "repository": "https://github.com/bhaweshtibrewal/security-engineer-agent",
+  "license": "Apache-2.0",
+  "keywords": [
+    "security",
+    "agent skill",
+    "xtarvrse"
+  ]
+}

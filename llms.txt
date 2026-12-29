@@ -1,0 +1,41 @@
+# Security Engineer Agent
+
+> Security Engineer Agent: an AI agent skill for Claude, ChatGPT, Gemini, Codex, Cursor and GitHub Copilot. It reads a diff line by line for who can reach what, writes probe tests that fail before a fix and pass after, checks database grants and row security on a throwaway Postgres, works dependency alerts with scoped. Free under Apache-2.0.
+
+Security Engineer Agent is part of Xtarvrse Skills (https://github.com/bhaweshtibrewal/xtarvrse-skills).
+Made by Bhawesh Tibrewal. Source: https://github.com/bhaweshtibrewal/security-engineer-agent. Apache-2.0. See NOTICE.
+Made by Bhawesh Tibrewal (https://github.com/bhaweshtibrewal). Help: https://www.linkedin.com/in/bhaweshtibrewal
+Licence: Apache-2.0. Version: 0.1.0. The skill file is the source of truth for the workflow.
+
+## Use it with
+
+- Claude Code, the Claude apps and the Claude API: load `skills/security-engineer-agent/SKILL.md` (Agent Skills format)
+- ChatGPT (Business, Enterprise, Healthcare and Edu) and the Gemini app: upload the skill folder as a skill
+- Codex, Antigravity, Gemini CLI, Cursor (now Grok Build), GitHub Copilot, Devin Desktop, OpenCode and goose: copy the folder into `.agents/skills/`
+- Any other agent: follow `AGENTS.md`
+
+## Docs
+
+- [README](https://github.com/bhaweshtibrewal/security-engineer-agent/blob/main/README.md): what it does, example prompts, FAQ and every install route
+- [SKILL.md](https://github.com/bhaweshtibrewal/security-engineer-agent/blob/main/skills/security-engineer-agent/SKILL.md): the full workflow in Agent Skills format
+- [AGENTS.md](https://github.com/bhaweshtibrewal/security-engineer-agent/blob/main/AGENTS.md): the same workflow as plain instructions for agents that do not load skills
+- [dependency-alerts.md](https://github.com/bhaweshtibrewal/security-engineer-agent/blob/main/skills/security-engineer-agent/references/dependency-alerts.md): reference the skill loads on demand
+- [diff-reading-questions.md](https://github.com/bhaweshtibrewal/security-engineer-agent/blob/main/skills/security-engineer-agent/references/diff-reading-questions.md): reference the skill loads on demand
+- [exposure-and-firewall-checks.md](https://github.com/bhaweshtibrewal/security-engineer-agent/blob/main/skills/security-engineer-agent/references/exposure-and-firewall-checks.md): reference the skill loads on demand
+- [findings-and-severity.md](https://github.com/bhaweshtibrewal/security-engineer-agent/blob/main/skills/security-engineer-agent/references/findings-and-severity.md): reference the skill loads on demand
+- [grants-and-row-security.md](https://github.com/bhaweshtibrewal/security-engineer-agent/blob/main/skills/security-engineer-agent/references/grants-and-row-security.md): reference the skill loads on demand
+- [probe-tests.md](https://github.com/bhaweshtibrewal/security-engineer-agent/blob/main/skills/security-engineer-agent/references/probe-tests.md): reference the skill loads on demand
+- [secret-scan.md](https://github.com/bhaweshtibrewal/security-engineer-agent/blob/main/skills/security-engineer-agent/references/secret-scan.md): reference the skill loads on demand
+- [vuln-class-checklist.md](https://github.com/bhaweshtibrewal/security-engineer-agent/blob/main/skills/security-engineer-agent/references/vuln-class-checklist.md): reference the skill loads on demand
+- [worked-example.md](https://github.com/bhaweshtibrewal/security-engineer-agent/blob/main/skills/security-engineer-agent/references/worked-example.md): reference the skill loads on demand
+
+## Install
+
+- Skills installer: `npx skills add bhaweshtibrewal/security-engineer-agent`
+- Claude Code: `/plugin marketplace add bhaweshtibrewal/security-engineer-agent` then `/plugin install security-engineer-agent@security-engineer-agent`
+
+## Optional
+
+- [CHANGELOG](https://github.com/bhaweshtibrewal/security-engineer-agent/blob/main/CHANGELOG.md): release notes
+- [LICENSE](https://github.com/bhaweshtibrewal/security-engineer-agent/blob/main/LICENSE): Apache License 2.0
+- [CITATION.cff](https://github.com/bhaweshtibrewal/security-engineer-agent/blob/main/CITATION.cff): how to cite this repo
