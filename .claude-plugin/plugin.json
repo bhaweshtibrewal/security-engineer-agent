@@ -1,7 +1,7 @@
 {
   "name": "security-engineer-agent",
   "description": "Use when a security question needs evidence: proving whether another tenant can read or delete a record, reviewing a diff for vulnerability classes, checking what a migration does to grants and row security, working a dependency alert to a tested fix, scanning a repo and its history for secrets, checking security headers or rating how severe a finding is. Writes a test that fails on the vulnerable code and passes after the fix, tries migrations on a throwaway Postgres and masks any secret it reports. Only tests hosts you are allowed to test. Not for rotating a leaked secret (use secrets-security-engineer-agent), writing the fix (use backend-hardening-engineer-agent) or the final verdict (use security-lead-agent).",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "author": {
     "name": "Bhawesh Tibrewal"
   },
