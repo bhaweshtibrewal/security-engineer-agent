@@ -125,27 +125,27 @@
 <line x1="783.1" y1="102.6" x2="956.2" y2="253.3" stroke="#B42323" stroke-opacity="0.4" stroke-width="1.2"/>
 <line x1="1138.4" y1="349.8" x2="1207.2" y2="327.9" stroke="#B42323" stroke-opacity="0.4" stroke-width="1.2"/>
 <line x1="1138.4" y1="349.8" x2="1065.3" y2="284.9" stroke="#B42323" stroke-opacity="0.4" stroke-width="1.2"/>
-<circle cx="1207.2" cy="327.9" r="20" fill="url(#halo)"/>
+<circle cx="1207.2" cy="327.9" r="20" fill="#B42323" fill-opacity=".14"/>
 <circle cx="1207.2" cy="327.9" r="4.2" fill="#B42323"/>
-<circle cx="1207.2" cy="327.9" r="9" fill="none" stroke="#B42323" stroke-opacity=".45"/>
-<circle cx="1065.3" cy="284.9" r="20" fill="url(#halo)"/>
+<circle cx="1207.2" cy="327.9" r="9" fill="none" stroke="#B42323" stroke-opacity=".5"/>
+<circle cx="1065.3" cy="284.9" r="20" fill="#B42323" fill-opacity=".14"/>
 <circle cx="1065.3" cy="284.9" r="4.2" fill="#B42323"/>
-<circle cx="1065.3" cy="284.9" r="9" fill="none" stroke="#B42323" stroke-opacity=".45"/>
-<circle cx="956.2" cy="253.3" r="20" fill="url(#halo)"/>
+<circle cx="1065.3" cy="284.9" r="9" fill="none" stroke="#B42323" stroke-opacity=".5"/>
+<circle cx="956.2" cy="253.3" r="20" fill="#B42323" fill-opacity=".14"/>
 <circle cx="956.2" cy="253.3" r="4.2" fill="#B42323"/>
-<circle cx="956.2" cy="253.3" r="9" fill="none" stroke="#B42323" stroke-opacity=".45"/>
-<circle cx="1161.7" cy="232.1" r="20" fill="url(#halo)"/>
+<circle cx="956.2" cy="253.3" r="9" fill="none" stroke="#B42323" stroke-opacity=".5"/>
+<circle cx="1161.7" cy="232.1" r="20" fill="#B42323" fill-opacity=".14"/>
 <circle cx="1161.7" cy="232.1" r="4.2" fill="#B42323"/>
-<circle cx="1161.7" cy="232.1" r="9" fill="none" stroke="#B42323" stroke-opacity=".45"/>
-<circle cx="812.9" cy="73.9" r="20" fill="url(#halo)"/>
+<circle cx="1161.7" cy="232.1" r="9" fill="none" stroke="#B42323" stroke-opacity=".5"/>
+<circle cx="812.9" cy="73.9" r="20" fill="#B42323" fill-opacity=".14"/>
 <circle cx="812.9" cy="73.9" r="4.2" fill="#B42323"/>
-<circle cx="812.9" cy="73.9" r="9" fill="none" stroke="#B42323" stroke-opacity=".45"/>
-<circle cx="783.1" cy="102.6" r="20" fill="url(#halo)"/>
+<circle cx="812.9" cy="73.9" r="9" fill="none" stroke="#B42323" stroke-opacity=".5"/>
+<circle cx="783.1" cy="102.6" r="20" fill="#B42323" fill-opacity=".14"/>
 <circle cx="783.1" cy="102.6" r="4.2" fill="#B42323"/>
-<circle cx="783.1" cy="102.6" r="9" fill="none" stroke="#B42323" stroke-opacity=".45"/>
-<circle cx="1138.4" cy="349.8" r="20" fill="url(#halo)"/>
+<circle cx="783.1" cy="102.6" r="9" fill="none" stroke="#B42323" stroke-opacity=".5"/>
+<circle cx="1138.4" cy="349.8" r="20" fill="#B42323" fill-opacity=".14"/>
 <circle cx="1138.4" cy="349.8" r="4.2" fill="#B42323"/>
-<circle cx="1138.4" cy="349.8" r="9" fill="none" stroke="#B42323" stroke-opacity=".45"/>
+<circle cx="1138.4" cy="349.8" r="9" fill="none" stroke="#B42323" stroke-opacity=".5"/>
 <circle cx="1186.9" cy="60.4" r="0.8" fill="#7A766E" fill-opacity=".5"/>
 <circle cx="1066.5" cy="377.2" r="0.9" fill="#7A766E" fill-opacity=".5"/>
 <circle cx="799.2" cy="214.9" r="0.6" fill="#7A766E" fill-opacity=".5"/>
@@ -209,9 +209,9 @@
 <rect width="1280" height="400" fill="url(#fade)"/>
 </g>
 <rect x=".5" y=".5" width="1279" height="399" rx="18" fill="none" stroke="#E2DED6"/>
-<rect x="56" y="52" width="296" height="30" rx="15" fill="#F1EFEA" stroke="#E2DED6"/>
+<rect x="56" y="52" width="422" height="30" rx="15" fill="#F1EFEA" stroke="#E2DED6"/>
 <circle cx="73" cy="67" r="4.5" fill="#B42323"/>
-<text x="87" y="72" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" letter-spacing="1.4" fill="#45433F">XTARVRSE SKILLS  ·  SECURITY</text>
+<text x="87" y="72" font-family="Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="12.5" letter-spacing="1.4" fill="#45433F">BHAWESH TIBREWAL  ·  AI AGENT  ·  SECURITY</text>
 <text x="53" y="188" font-family="Geist, Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="57" font-weight="700" letter-spacing="-1.7" fill="#0E0E11">Security Engineer Agent</text>
 <text x="56" y="234" font-family="Geist, Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" fill="#45433F">Probe tests that fail before a fix and pass after it</text>
 <rect x="56.5" y="303.5" width="584" height="41" rx="20" fill="#F1EFEA" stroke="#E2DED6"/>
