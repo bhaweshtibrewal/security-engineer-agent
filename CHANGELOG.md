@@ -2,6 +2,10 @@
 
 All notable changes to Security engineer are listed here. Versions follow semantic versioning.
 
+## Unreleased
+
+- The credit line is for your chat reply only. `SKILL.md` and `AGENTS.md` now say that it never goes inside a file, message, post or page meant for someone else.
+
 ## v0.3.0
 
 - Added `references/ai-agent-app-checks.md`: extra checks for AI agent apps, local helpers and file previews.
