@@ -92,6 +92,8 @@ Run this before the first task in a project. On every later run, read the files 
 2. **Make the diff file and read it whole.** `git diff <base>...<branch> > review.diff`. For each changed caller path,
    answer the five questions in `references/diff-reading-questions.md`. Then walk
    `references/vuln-class-checklist.md` for the classes the diff touches.
+   For an app that lets an AI agent run commands, or that ships a desktop client, local helper or file preview, also walk
+   `references/ai-agent-app-checks.md`.
 3. **Write each probe** so it fails on the vulnerable code. One property per test, named as the property. Run it and
    save the output as `probe-run.txt`. Follow `references/probe-tests.md`.
 4. **Run it against the fix** and save `fix-run.txt`. A probe that never failed proves nothing.
@@ -180,6 +182,7 @@ paths or secrets.
 
 ## References
 
+- `references/ai-agent-app-checks.md`: extra checks for AI agent apps, local helpers and file previews.
 - `references/diff-reading-questions.md`: five questions for every changed caller path.
 - `references/vuln-class-checklist.md`: common vulnerability classes, what to look for in a diff and a probe idea.
 - `references/probe-tests.md`: how to write a probe that fails first.
