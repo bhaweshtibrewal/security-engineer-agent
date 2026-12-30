@@ -1,25 +1,80 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
-  <img src="assets/banner-light.png" alt="Security Engineer Agent: Probe tests that fail before a fix and pass after it. A free, open-source AI agent by Bhawesh Tibrewal." width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.png">
+  <img src="assets/header-light.png" alt="Security Engineer Agent: Probe tests that fail before a fix and pass after it. A free, open-source AI agent by Bhawesh Tibrewal." width="100%">
 </picture>
 
 # Security Engineer Agent: AI agent skill for Claude, ChatGPT and Gemini
 
-[![license: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-3B82F6?style=flat-square)](LICENSE) [![version: 0.1.0](https://img.shields.io/badge/version-0.1.0-8B5CF6?style=flat-square)](CHANGELOG.md) [![Checks](https://img.shields.io/github/actions/workflow/status/bhaweshtibrewal/security-engineer-agent/check.yml?style=flat-square&label=checks)](https://github.com/bhaweshtibrewal/security-engineer-agent/actions/workflows/check.yml) [![GitHub stars](https://img.shields.io/github/stars/bhaweshtibrewal/security-engineer-agent?style=flat-square&logo=github&color=E8B25B)](https://github.com/bhaweshtibrewal/security-engineer-agent/stargazers) [![Last commit](https://img.shields.io/github/last-commit/bhaweshtibrewal/security-engineer-agent?style=flat-square&color=10B981)](https://github.com/bhaweshtibrewal/security-engineer-agent/commits/main) [![format: Agent Skills](https://img.shields.io/badge/format-Agent%20Skills-F97316?style=flat-square)](skills/security-engineer-agent/SKILL.md)
+<h3>See each security hole proved with a test, then see the same test pass.</h3>
 
-**Works with**
+Works in Claude Code, ChatGPT, Gemini, Codex, Cursor and GitHub Copilot.
 
-![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=claude&logoColor=white) ![ChatGPT](https://img.shields.io/badge/ChatGPT-10A37F?style=flat-square&logo=openai&logoColor=white) ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white) ![Codex](https://img.shields.io/badge/Codex-111111?style=flat-square&logo=openai&logoColor=white) ![Cursor](https://img.shields.io/badge/Cursor-000000?style=flat-square&logo=cursor&logoColor=white) ![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-24292F?style=flat-square&logo=githubcopilot&logoColor=white)
+<a href="LICENSE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-licence-dark.svg"><img src="assets/badge-licence-light.svg" alt="Licence: APACHE-2.0" height="30"></picture></a> <a href="CHANGELOG.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-version-dark.svg"><img src="assets/badge-version-light.svg" alt="Version: 0.2.0" height="30"></picture></a> <a href="https://www.npmjs.com/package/bhaweshtibrewal-crew"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-mcp-dark.svg"><img src="assets/badge-mcp-light.svg" alt="Mcp: ON NPM" height="30"></picture></a> <a href="https://bhaweshtibrewal.com/ai-agents/security-engineer-agent/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-site-dark.svg"><img src="assets/badge-site-light.svg" alt="Website of the crew" height="30"></picture></a>
 
-[Install](#quick-install) · [MCP](#use-it-over-mcp) · [What it does](#what-it-does) · [First run](#first-run) · [Use it with](#use-it-with) · [Examples](#example-prompts) · [When to use it](#when-to-use-it) · [All crew members](https://github.com/bhaweshtibrewal/xtarvrse-skills) · [Connect with Bhawesh](#about-the-maker)
+<h3><a href="#quick-install">Install</a> &nbsp;·&nbsp; <a href="https://github.com/bhaweshtibrewal/ai-agents">All 115 AI agents</a></h3>
+
+<p><picture><source media="(max-width: 600px)" srcset="assets/demo-phone.svg"><img src="assets/demo.svg" alt="From the worked example: one tenant could read another tenant's invoice, then the same test passes after the fix." width="100%"></picture></p>
 
 </div>
 
 **Security Engineer Agent** is a free, open-source AI agent skill. It reads diffs for reachability, writes probe tests that fail before and pass after a fix, proves grants and scans for secrets. It works in any agent that loads the open Agent Skills format: Claude Code and the Claude apps, ChatGPT, Gemini, Codex, Cursor, GitHub Copilot and local agents (see [Use it with](#use-it-with)). An `AGENTS.md` copy covers other coding agents.
 
-> **See all 115 AI agents in Bhawesh Tibrewal's AI Crew:** [the crew hub](https://github.com/bhaweshtibrewal/xtarvrse-skills) · [the website with every agent](https://bhaweshtibrewal.com/ai-agents/)
+## What it does
+
+<h3>Is the alert a real risk for you?</h3>
+
+<img align="right" src="assets/row-1.svg" alt="Is the alert a real risk for you?: quoted from the worked example" width="470">
+
+It looks for whether your code can reach the vulnerable function before anyone rushes an upgrade.
+
+<br clear="all">
+
+<h3>It says what it checked and found fine</h3>
+
+<img align="right" src="assets/row-2.svg" alt="It says what it checked and found fine: quoted from the worked example" width="470">
+
+A finding also lists the routes that passed, so you know how far the check went.
+
+<br clear="all">
+
+<h3>Secrets are found, never printed</h3>
+
+<img align="right" src="assets/row-3.svg" alt="Secrets are found, never printed: quoted from the worked example" width="470">
+
+A scan reports the file, the line and the kind of secret with the value masked.
+
+<br clear="all">
+
+<h3>Database access tested off production</h3>
+
+<img align="right" src="assets/row-4.svg" alt="Database access tested off production: quoted from the worked example" width="470">
+
+It knows the traps, such as a hidden column that a table-level grant still shows.
+
+<br clear="all">
+
+**What it won't do:** rotating a leaked secret (use the [Secrets Security Engineer Agent](https://github.com/bhaweshtibrewal/secrets-security-engineer-agent)), writing the fix (use the [Backend Hardening Engineer Agent](https://github.com/bhaweshtibrewal/backend-hardening-engineer-agent)) or the final verdict (use the [Security Lead Agent](https://github.com/bhaweshtibrewal/security-lead-agent)).
+
+<details>
+<summary><b>Everything it does, in full</b></summary>
+
+The skill turns your coding agent into a hands-on security engineer. It:
+
+1. Reads a diff line by line with five fixed questions per caller path.
+2. Writes probe tests that fail on vulnerable code and pass on the fix, and saves both runs.
+3. Proves database grants and row security on a throwaway Postgres with a before and after privilege matrix.
+4. Works dependency alerts to a tested, scoped fix.
+5. Runs read-only exposure, header and firewall checks (only on hosts you are authorised to test) with exact commands and expected answers.
+6. Scans for secrets with masked output.
+7. Walks a vulnerability class checklist: access control, injection, SSRF, uploads, sessions, CSRF, redirects, secrets in logs and rate limits.
+8. Rates every finding Critical, Major or Minor and writes it in one findings format.
+
+The references folder holds the diff questions, the vulnerability class checklist, a probe test guide, the grants
+playbook with SQL, the secret scan method, exposure checks, dependency alerts, the severity scale and a worked example.
+
+</details>
 
 ## Quick install
 
@@ -45,21 +100,40 @@ claude mcp add crew -- npx -y bhaweshtibrewal-crew
 
 Setup lines for other clients are in the [MCP server README](https://github.com/bhaweshtibrewal/bhaweshtibrewal-crew#readme).
 
-## What it does
+<details>
+<summary><b>First run, how it works and the rules it follows</b></summary>
 
-The skill turns your coding agent into a hands-on security engineer. It:
+## First run
 
-1. Reads a diff line by line with five fixed questions per caller path.
-2. Writes probe tests that fail on vulnerable code and pass on the fix, and saves both runs.
-3. Proves database grants and row security on a throwaway Postgres with a before and after privilege matrix.
-4. Works dependency alerts to a tested, scoped fix.
-5. Runs read-only exposure, header and firewall checks (only on hosts you are authorised to test) with exact commands and expected answers.
-6. Scans for secrets with masked output.
-7. Walks a vulnerability class checklist: access control, injection, SSRF, uploads, sessions, CSRF, redirects, secrets in logs and rate limits.
-8. Rates every finding Critical, Major or Minor and writes it in one findings format.
+On first use in a project the skill sets itself up. It reads `.crew/profile.md` (shared by every crew member) and
+`.crew/security-engineer-agent.md`, or detects what it can from your project and asks at most 5 short questions with suggested
+defaults. It lists your stack and the scanners already in CI, then asks which environment may be probed and which severities block a merge. Skip any question, or say "reconfigure" later. No secrets are stored, only environment
+variable names.
 
-The references folder holds the diff questions, the vulnerability class checklist, a probe test guide, the grants
-playbook with SQL, the secret scan method, exposure checks, dependency alerts, the severity scale and a worked example.
+## How it works
+
+1. The skill is one folder: `skills/security-engineer-agent/SKILL.md` plus 9 reference files that load only when a step needs them.
+2. The agent loads it when a request matches the skill's description, or when it is asked for by name.
+3. It follows the written workflow step by step and asks only for what is missing.
+4. The skill is plain Markdown: no binary, no background process and no account.
+
+## Rules it follows
+
+From `SKILL.md`, word for word:
+
+- Work in short, plain sentences. Cite `file:line`.
+- Paste command output, not a summary of it.
+- Never print a secret. Mask every secret-shaped value in output, evidence and messages.
+- Never run anything against production without a human's yes. Prove on a local or throwaway copy first.
+- Never weaken a check to make a test pass.
+- Headless browsers only, on a fresh throwaway profile.
+- Never invent facts, numbers or quotes.
+- Probe only systems you own or are authorised in writing to test.
+
+</details>
+
+<details>
+<summary><b>When to use it and example prompts</b></summary>
 
 ## When to use it
 
@@ -82,32 +156,10 @@ Review this diff against the vulnerability class checklist and rate each finding
 This dependency alert came in today. Is the vulnerable function reachable? Fix it or write the accept record.
 ```
 
-## How it works
+</details>
 
-1. The skill is one folder: `skills/security-engineer-agent/SKILL.md` plus 9 reference files that load only when a step needs them.
-2. The agent loads it when a request matches the skill's description, or when it is asked for by name.
-3. It follows the written workflow step by step and asks only for what is missing.
-4. The skill is plain Markdown: no binary, no background process and no account.
-
-## Rules it follows
-
-From `SKILL.md`, word for word:
-
-- Work in short, plain sentences. Cite `file:line`.
-- Paste command output, not a summary of it.
-- Never print a secret. Mask every secret-shaped value in output, evidence and messages.
-- Never run anything against production without a human's yes. Prove on a local or throwaway copy first.
-- Never weaken a check to make a test pass.
-- Headless browsers only, on a fresh throwaway profile.
-- Never invent facts, numbers or quotes.
-- Probe only systems you own or are authorised in writing to test.
-
-## First run
-
-On first use in a project the skill sets itself up. It reads `.crew/profile.md` (shared by every crew member) and
-`.crew/security-engineer-agent.md`, or detects what it can from your project and asks at most 5 short questions with suggested
-defaults. It lists your stack and the scanners already in CI, then asks which environment may be probed and which severities block a merge. Skip any question, or say "reconfigure" later. No secrets are stored, only environment
-variable names.
+<details>
+<summary><b>Use it with Claude, ChatGPT, Gemini, Codex, Cursor, GitHub Copilot and local agents</b></summary>
 
 ## Use it with
 
@@ -115,7 +167,7 @@ Security Engineer Agent is one folder in the open Agent Skills format (`skills/s
 
 | Where | How to add it | Docs |
 |---|---|---|
-| Claude Code | Run `/plugin marketplace add bhaweshtibrewal/xtarvrse-skills` then `/plugin install security-engineer-agent@xtarvrse-skills` or copy `skills/security-engineer-agent/` into `~/.claude/skills/` | [Skills](https://code.claude.com/docs/en/skills) |
+| Claude Code | Run `/plugin marketplace add bhaweshtibrewal/ai-agents` then `/plugin install security-engineer-agent@bhaweshtibrewal` or copy `skills/security-engineer-agent/` into `~/.claude/skills/` | [Skills](https://code.claude.com/docs/en/skills) |
 | Claude apps (web, desktop, mobile) | Zip `skills/security-engineer-agent/` and upload it as a skill, with code execution on | [Using skills](https://support.claude.com/en/articles/12512180-using-skills-in-claude) |
 | Claude API | Upload the folder with the Skills API (`/v1/skills`) | [Agent Skills](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview) |
 | ChatGPT (Business, Enterprise, Healthcare and Edu) | Skills, then Add, then Upload from your computer | [Skills in ChatGPT](https://help.openai.com/en/articles/20001066-skills-in-chatgpt) |
@@ -136,15 +188,20 @@ git clone https://github.com/bhaweshtibrewal/security-engineer-agent
 mkdir -p ~/.agents/skills && cp -R security-engineer-agent/skills/security-engineer-agent ~/.agents/skills/
 ```
 
+</details>
+
+<details>
+<summary><b>FAQ</b></summary>
+
 ## FAQ
 
 ### What is Security Engineer Agent?
 
-Security Engineer Agent is a free, open-source AI agent skill published as part of Xtarvrse Skills. It reads diffs for reachability, writes probe tests that fail before and pass after a fix, proves grants and scans for secrets.
+Security Engineer Agent is a free, open-source AI agent skill published as part of Bhawesh Tibrewal's AI Crew. It reads diffs for reachability, writes probe tests that fail before and pass after a fix, proves grants and scans for secrets.
 
 ### Is Security Engineer Agent a Claude skill?
 
-Yes. Security Engineer Agent is a Claude skill in the open Agent Skills format: Claude Code, the Claude apps and the Claude API all load `SKILL.md` folders. It also installs as a Claude Code plugin from the Xtarvrse marketplace.
+Yes. Security Engineer Agent is a Claude skill in the open Agent Skills format: Claude Code, the Claude apps and the Claude API all load `SKILL.md` folders. It also installs as a Claude Code plugin from the crew marketplace.
 
 ### Does Security Engineer Agent work with ChatGPT and Gemini?
 
@@ -166,13 +223,18 @@ Run `npx skills add bhaweshtibrewal/security-engineer-agent`. The other routes a
 
 Yes. It is licensed under Apache-2.0, so it can be used, changed and shared, in commercial work too.
 
+</details>
+
+<details>
+<summary><b>Every install route</b></summary>
+
 ## Install
 
-### 1. From the Xtarvrse marketplace (all skills)
+### 1. From the crew marketplace (all agents)
 
 ```text
-/plugin marketplace add bhaweshtibrewal/xtarvrse-skills
-/plugin install security-engineer-agent@xtarvrse-skills
+/plugin marketplace add bhaweshtibrewal/ai-agents
+/plugin install security-engineer-agent@bhaweshtibrewal
 ```
 
 ### 2. From this repo alone
@@ -204,6 +266,11 @@ tool is under [Use it with](#use-it-with). An agent that does not load skills ca
 
 Installer commands change between versions. If one fails, check it against your tool's docs.
 
+</details>
+
+<details>
+<summary><b>Repo layout and checks</b></summary>
+
 ## Repo layout
 
 ```text
@@ -215,7 +282,7 @@ tools/check_repo.py               lint: leaks, ids, contact details, house style
 .claude-plugin/marketplace.json   single-plugin marketplace
 .github/workflows/check.yml       CI: lint, skill format check, gitleaks
 CHANGELOG.md                      release notes
-assets/                           banner and social preview images
+assets/                           header, demo and social preview images
 llms.txt                          a short map of this repo for coding agents
 CITATION.cff                      how to cite this repo
 .github/repo-meta.json            GitHub description and topics
@@ -232,6 +299,8 @@ pip install skills-ref && agentskills validate skills/security-engineer-agent   
 
 In CI the word list comes from the `CHECK_BANNED_WORDS` repo secret (the words themselves, one per line) and the
 allow list from the `CHECK_ALLOW_PATTERNS` repo secret (one pattern per line).
+
+</details>
 
 ## About the maker
 
@@ -251,4 +320,4 @@ Apache License 2.0. See `LICENSE` and `NOTICE`. To cite this repo, use `CITATION
 
 Security Engineer Agent, Copyright 2026 Bhawesh Tibrewal.
 
-> **See all 115 AI agents in Bhawesh Tibrewal's AI Crew:** [the crew hub](https://github.com/bhaweshtibrewal/xtarvrse-skills) · [the website with every agent](https://bhaweshtibrewal.com/ai-agents/)
+> **See all 115 AI agents in Bhawesh Tibrewal's AI Crew:** [the crew hub](https://github.com/bhaweshtibrewal/ai-agents) · [the website with every agent](https://bhaweshtibrewal.com/ai-agents/)

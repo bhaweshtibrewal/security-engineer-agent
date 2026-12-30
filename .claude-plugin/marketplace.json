@@ -1,6 +1,6 @@
 {
   "name": "security-engineer-agent",
-  "description": "Acts as a hands-on security engineer. Reads a diff line by line for who can reach what, writes probe tests that fail before a fix and pass after, checks database grants and row security on a throwaway Postgres, works dependency alerts with scoped upgrades, runs read-only exposure and header checks and scans for secret-shaped strings with masked output. Use it to execute a security review plan or to prove a security finding with evidence.",
+  "description": "Use when a security question needs evidence: proving whether another tenant can read or delete a record, reviewing a diff for vulnerability classes, checking what a migration does to grants and row security, working a dependency alert to a tested fix, scanning a repo and its history for secrets, checking security headers or rating how severe a finding is. Writes a test that fails on the vulnerable code and passes after the fix, tries migrations on a throwaway Postgres and masks any secret it reports. Only tests hosts you are allowed to test. Not for rotating a leaked secret (use secrets-security-engineer-agent), writing the fix (use backend-hardening-engineer-agent) or the final verdict (use security-lead-agent).",
   "owner": {
     "name": "Bhawesh Tibrewal"
   },
@@ -8,7 +8,7 @@
     {
       "name": "security-engineer-agent",
       "source": "./",
-      "description": "Acts as a hands-on security engineer. Reads a diff line by line for who can reach what, writes probe tests that fail before a fix and pass after, checks database grants and row security on a throwaway Postgres, works dependency alerts with scoped upgrades, runs read-only exposure and header checks and scans for secret-shaped strings with masked output. Use it to execute a security review plan or to prove a security finding with evidence."
+      "description": "Use when a security question needs evidence: proving whether another tenant can read or delete a record, reviewing a diff for vulnerability classes, checking what a migration does to grants and row security, working a dependency alert to a tested fix, scanning a repo and its history for secrets, checking security headers or rating how severe a finding is. Writes a test that fails on the vulnerable code and passes after the fix, tries migrations on a throwaway Postgres and masks any secret it reports. Only tests hosts you are allowed to test. Not for rotating a leaked secret (use secrets-security-engineer-agent), writing the fix (use backend-hardening-engineer-agent) or the final verdict (use security-lead-agent)."
     }
   ]
 }
