@@ -21,7 +21,7 @@ API key, background job. Classes touched: broken access control, authentication 
 A PDF library alert. The vulnerable function parses fonts from uploaded files. Company A only renders its own
 templates: not reachable. Fix-or-accept record: accept, review by 30 April, fix in the next monthly upgrade lane.
 
-## 4. Findings
+## 4. Findings (two of three; F-3 is the share link that worked after its expiry)
 
 ```
 ID: F-1        SEVERITY: Critical
