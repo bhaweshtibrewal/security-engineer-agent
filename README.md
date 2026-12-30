@@ -1,15 +1,25 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
-    <img src="assets/banner-light.png" alt="Security Engineer Agent: Probe tests that fail before a fix and pass after it. An open-source AI agent skill." width="100%">
-  </picture>
-</p>
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
+  <img src="assets/banner-light.png" alt="Security Engineer Agent: Probe tests that fail before a fix and pass after it. A free, open-source AI agent skill from Xtarvrse Skills." width="100%">
+</picture>
 
 # Security Engineer Agent: AI agent skill for Claude, ChatGPT and Gemini
 
-**Security Engineer Agent** is a free, open-source AI agent skill. It reads diffs for reachability, writes probe tests that fail before and pass after a fix, proves grants and scans for secrets. It works in any agent that loads the open Agent Skills format: Claude Code and the Claude apps, ChatGPT, Gemini, Codex, Cursor, GitHub Copilot and local agents (see [Use it with](#use-it-with)). An `AGENTS.md` copy covers other coding agents.
+**Probe tests that fail before a fix and pass after it**
 
-[![Licence: Apache-2.0](https://img.shields.io/badge/licence-Apache--2.0-30363d)](LICENSE) [![Version 0.1.0](https://img.shields.io/badge/version-0.1.0-30363d)](CHANGELOG.md) [![Agent Skills format](https://img.shields.io/badge/format-Agent%20Skills-30363d)](skills/security-engineer-agent/SKILL.md) [![Claude Code plugin](https://img.shields.io/badge/Claude%20Code-plugin-30363d)](.claude-plugin/plugin.json) [![Checks](https://github.com/bhaweshtibrewal/security-engineer-agent/actions/workflows/check.yml/badge.svg)](https://github.com/bhaweshtibrewal/security-engineer-agent/actions/workflows/check.yml)
+[![license: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-3B82F6?style=flat-square)](LICENSE) [![version: 0.1.0](https://img.shields.io/badge/version-0.1.0-8B5CF6?style=flat-square)](CHANGELOG.md) [![Checks](https://img.shields.io/github/actions/workflow/status/bhaweshtibrewal/security-engineer-agent/check.yml?style=flat-square&label=checks)](https://github.com/bhaweshtibrewal/security-engineer-agent/actions/workflows/check.yml) [![GitHub stars](https://img.shields.io/github/stars/bhaweshtibrewal/security-engineer-agent?style=flat-square&logo=github&color=E8B25B)](https://github.com/bhaweshtibrewal/security-engineer-agent/stargazers) [![Last commit](https://img.shields.io/github/last-commit/bhaweshtibrewal/security-engineer-agent?style=flat-square&color=10B981)](https://github.com/bhaweshtibrewal/security-engineer-agent/commits/main) [![format: Agent Skills](https://img.shields.io/badge/format-Agent%20Skills-F97316?style=flat-square)](skills/security-engineer-agent/SKILL.md)
+
+**Works with**
+
+![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=claude&logoColor=white) ![ChatGPT](https://img.shields.io/badge/ChatGPT-10A37F?style=flat-square&logo=openai&logoColor=white) ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white) ![Codex](https://img.shields.io/badge/Codex-111111?style=flat-square&logo=openai&logoColor=white) ![Cursor](https://img.shields.io/badge/Cursor-000000?style=flat-square&logo=cursor&logoColor=white) ![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-24292F?style=flat-square&logo=githubcopilot&logoColor=white)
+
+[Install](#quick-install) · [What it does](#what-it-does) · [First run](#first-run) · [Use it with](#use-it-with) · [Examples](#example-prompts) · [When to use it](#when-to-use-it) · [All crew members](https://github.com/bhaweshtibrewal/xtarvrse-skills) · [Connect with Bhawesh](#about-the-maker)
+
+</div>
+
+**Security Engineer Agent** is a free, open-source AI agent skill. It reads diffs for reachability, writes probe tests that fail before and pass after a fix, proves grants and scans for secrets. It works in any agent that loads the open Agent Skills format: Claude Code and the Claude apps, ChatGPT, Gemini, Codex, Cursor, GitHub Copilot and local agents (see [Use it with](#use-it-with)). An `AGENTS.md` copy covers other coding agents.
 
 > **Part of Xtarvrse Skills: https://github.com/bhaweshtibrewal/xtarvrse-skills**
 
