@@ -2,6 +2,10 @@
 
 All notable changes to Security engineer are listed here. Versions follow semantic versioning.
 
+## v0.5.1
+
+- The README, `SKILL.md` and `AGENTS.md` point to the whole AI crew without a number, so they stay true when an agent joins.
+
 ## v0.5.0
 
 - The worked example is corrected: what it says now follows from its own numbers and sources.
