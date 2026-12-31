@@ -2,6 +2,12 @@
 
 All notable changes to Security engineer are listed here. Versions follow semantic versioning.
 
+## v0.5.2
+
+- The page has a new title: "Security Engineer: prove a security hole, fix it and test it again". What it runs in stands in the first line under it.
+- New part "Make this agent better": how to report a wrong answer or change the text in the browser, without a terminal.
+- `tools/check_repo.py` is the crew's current copy.
+
 ## v0.5.1
 
 - The README, `SKILL.md` and `AGENTS.md` point to the whole AI crew without a number, so they stay true when an agent joins.
